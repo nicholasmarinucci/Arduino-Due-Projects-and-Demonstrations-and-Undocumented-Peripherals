@@ -1,0 +1,2 @@
+The Information and README's for each project is in the following directories of "Demonstrations", "Complete Projects" and "Register controlled Peripherals"
+The "Sketches precompiled" folder contains all the programs in the previous directory, pre-compiled into .bin files ready for flashing onto boards with bossac, for advanced users. Useful for cli machines or quick and easy testing without opening Arduino IDE or worrying about installing libraries/outdated stuff.
