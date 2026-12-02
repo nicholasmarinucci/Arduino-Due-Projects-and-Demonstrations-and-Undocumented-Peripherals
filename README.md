@@ -26,10 +26,10 @@ Arduino Due sketches I wrote: 11 register-level demos (PLL clock speed, timers, 
 
 **Register controlled peripherals**
 
-__Note: These are the hidden features and stuff in the ATsam3X8E MCU that the Arduino IDE doesn't
+Note: These are the hidden features and stuff in the ATsam3X8E MCU that the Arduino IDE doesn't
 have normal functions for, and to use them, you must learn register work. All of these sketches
 teach you how to do this, with comments in every one showing what each line of code does, the name
-and function of each register, and overall, tries to make such work simper and easier to understand. Some of them make up easy callable functions to easily do the following stuff, as in regular Arduino IDE, you use digitalWrite(), instead of manually setting bits in port registers.__
+and function of each register, and overall, tries to make such work simper and easier to understand. Some of them make up easy callable functions to easily do the following stuff, as in regular Arduino IDE, you use digitalWrite(), instead of manually setting bits in port registers.
 
 - Changing ATsam3X8E clock speed and clock source via PLL and PMC registers
 - Reading and controlling the inbuilt RTC peripheral
